@@ -1,1 +1,1 @@
-# odin-recipes
+Created a basic html website with images, ingredients, steps and links.
